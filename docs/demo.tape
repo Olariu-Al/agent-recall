@@ -10,7 +10,7 @@ Set TypingSpeed 25ms
 Set Theme "Catppuccin Mocha"
 
 Hide
-Type "export PS1='> ' && cd /home/ola/claude-projects/1claw-contest/Alex/agent-recall && set -a && . ./.env && set +a" Enter
+Type "export PS1='> ' && cd /home/ola/claude-projects/1claw-contest/Alex/current/agent-recall && set -a && . ./.env && set +a" Enter
 Type `recall() { node src/recall.ts "$@"; }` Enter
 Type "clear" Enter
 Show
